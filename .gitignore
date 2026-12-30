@@ -1,0 +1,10 @@
+bin/
+obj/
+combined/
+.vs/
+*.user
+*.suo
+*.pdb
+*.zip
+Thumbs.db
+.DS_Store
