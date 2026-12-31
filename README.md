@@ -4,6 +4,8 @@ Windows 透明桌宠，使用 C#、Windows Forms 和 GDI+ 编写。默认同时�
 
 ![站姿、表情和互动演示](docs/preview.gif)
 
+<a href="https://github.com/Sarahh-svg/SheepDesktopPet/releases/latest/download/SheepDesktopPet-Windows.zip"><img src="./download-windows.png" alt="直接下载 Windows 版（ZIP）" width="232"></a>
+
 ## 运行
 
 如果下载的是 Windows 成品包，解压后双击 `SheepDesktopPet.exe`。图片已经嵌入程序，可单独运行。右键点击桌宠可调整大小、切换模式、设置置顶或退出。
